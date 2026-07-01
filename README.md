@@ -7,7 +7,6 @@ C 기반 PCAP API를 사용하여 TCP 패킷의 Ethernet/IP/TCP 헤더와 Applic
 - `pcap_packet_printer.c`: PCAP 캡처 및 패킷 파싱 코드
 - `myheader.h`: Ethernet, IPv4, TCP 헤더 구조체 정의
 - `Makefile`: 빌드 스크립트
-- `보고서.md`: 과제 보고서
 
 ## Requirements
 
